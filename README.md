@@ -1,6 +1,6 @@
-# Awesome Python Project
+# Advent of Code 2026
 
-This is a template for python projects.
+[Advent of Code](https://adventofcode.com/2026)
 
 ## Virtual Environment
 
